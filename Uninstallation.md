@@ -1,10 +1,13 @@
-Uninstallation:
+Uninstallation - Assuming default distro name of "kWSL" - Adjust this to reflect your distro name:
 
-- Terminate the instance:
-  `` wslconfig /t kWSL``
+- First make sure there's no open files; terminate the instance:
 
-- Remove and Unregister the Distro:
-  `` %TEMP%\LxRunOffline.exe ui -n kWSL ``
+  ``wslconfig /t kWSL``
 
-- Remove Desktop Shortcuts
-- Remove Scheduled Task 
+- Unregister and Remove the Distro:
+
+  ``%TEMP%\LxRunOffline.exe ui -n kWSL ``
+
+- Remove Desktop Shortcuts (One console and one RDP config file)
+
+- Remove Scheduled Task (Name of your distro)
